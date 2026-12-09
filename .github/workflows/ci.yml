@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+      - name: Fresh-start demo (offline, mock model)
+        run: PYTHONPATH=src python src/cli.py --workbook data/demo/demo_workbook.xlsx --chunks data/demo/demo_chunks.jsonl --out out --mock
+      - name: No private workbook in the tree
+        run: |
+          if git ls-files | grep -E '\.xlsx$' | grep -v '^data/demo/demo_workbook.xlsx$'; then echo "a workbook other than the synthetic demo is committed"; exit 1; fi
+  docker-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t checker:ci .
+      - run: docker run --rm checker:ci

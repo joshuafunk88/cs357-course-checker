@@ -1,0 +1,13 @@
+# The real department workbook and anything derived from it must never be committed (it carries personnel context).
+*.xlsx
+!data/demo/demo_workbook.xlsx
+real*/
+private/
+out/
+*.jsonl
+!data/demo/demo_chunks.jsonl
+!artifacts/**/*.jsonl
+__pycache__/
+.venv/
+.env
+plan_out/

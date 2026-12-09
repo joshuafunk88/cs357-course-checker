@@ -1,0 +1,142 @@
+{"event": "model_call", "stage": "rules", "course": "BIO-101Q", "attempt": 1, "prompt_tokens": 281, "completion_tokens": 11, "ms": 7709, "ts": 1796735163.378}
+{"event": "gate", "stage": "rules", "course": "BIO-101Q", "attempt": 1, "passed": null, "reason": "model reported no prerequisite", "ts": 1796735163.378}
+{"event": "model_call", "stage": "rules", "course": "BIO-102Q", "attempt": 1, "prompt_tokens": 252, "completion_tokens": 11, "ms": 338, "ts": 1796735163.717}
+{"event": "gate", "stage": "rules", "course": "BIO-102Q", "attempt": 1, "passed": null, "reason": "model reported no prerequisite", "ts": 1796735163.717}
+{"event": "model_call", "stage": "rules", "course": "BIO-150", "attempt": 1, "prompt_tokens": 335, "completion_tokens": 11, "ms": 358, "ts": 1796735164.076}
+{"event": "gate", "stage": "rules", "course": "BIO-150", "attempt": 1, "passed": null, "reason": "model reported no prerequisite", "ts": 1796735164.076}
+{"event": "model_call", "stage": "rules", "course": "BIO-151", "attempt": 1, "prompt_tokens": 356, "completion_tokens": 11, "ms": 374, "ts": 1796735164.451}
+{"event": "gate", "stage": "rules", "course": "BIO-151", "attempt": 1, "passed": null, "reason": "model reported no prerequisite", "ts": 1796735164.451}
+{"event": "model_call", "stage": "rules", "course": "BIO-201W", "attempt": 1, "prompt_tokens": 474, "completion_tokens": 33, "ms": 932, "ts": 1796735165.384}
+{"event": "gate", "stage": "rules", "course": "BIO-201W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735165.384}
+{"event": "model_call", "stage": "rules", "course": "BIO-205", "attempt": 1, "prompt_tokens": 343, "completion_tokens": 49, "ms": 1227, "ts": 1796735166.612}
+{"event": "gate", "stage": "rules", "course": "BIO-205", "attempt": 1, "passed": true, "reason": "", "ts": 1796735166.612}
+{"event": "model_call", "stage": "rules", "course": "BIO-206", "attempt": 1, "prompt_tokens": 395, "completion_tokens": 34, "ms": 919, "ts": 1796735167.533}
+{"event": "gate", "stage": "rules", "course": "BIO-206", "attempt": 1, "passed": false, "reason": "G3 failed: your codes ['BIO/HS-205'] do not match the course codes in your quote ['BIO-205'].", "ts": 1796735167.533}
+{"event": "model_call", "stage": "rules", "course": "BIO-206", "attempt": 2, "prompt_tokens": 477, "completion_tokens": 32, "ms": 761, "ts": 1796735168.294}
+{"event": "gate", "stage": "rules", "course": "BIO-206", "attempt": 2, "passed": true, "reason": "", "ts": 1796735168.294}
+{"event": "model_call", "stage": "rules", "course": "BIO-220", "attempt": 1, "prompt_tokens": 277, "completion_tokens": 32, "ms": 820, "ts": 1796735169.115}
+{"event": "gate", "stage": "rules", "course": "BIO-220", "attempt": 1, "passed": true, "reason": "", "ts": 1796735169.115}
+{"event": "model_call", "stage": "rules", "course": "BIO-225", "attempt": 1, "prompt_tokens": 306, "completion_tokens": 47, "ms": 1161, "ts": 1796735170.278}
+{"event": "gate", "stage": "rules", "course": "BIO-225", "attempt": 1, "passed": true, "reason": "", "ts": 1796735170.278}
+{"event": "model_call", "stage": "rules", "course": "BIO-234", "attempt": 1, "prompt_tokens": 303, "completion_tokens": 32, "ms": 825, "ts": 1796735171.104}
+{"event": "gate", "stage": "rules", "course": "BIO-234", "attempt": 1, "passed": true, "reason": "", "ts": 1796735171.104}
+{"event": "model_call", "stage": "rules", "course": "BIO-300", "attempt": 1, "prompt_tokens": 389, "completion_tokens": 32, "ms": 871, "ts": 1796735171.977}
+{"event": "gate", "stage": "rules", "course": "BIO-300", "attempt": 1, "passed": true, "reason": "", "ts": 1796735171.977}
+{"event": "gate", "stage": "rules", "course": "BIO-303", "result": "no_chunks", "ts": 1796735171.977}
+{"event": "model_call", "stage": "rules", "course": "BIO-305", "attempt": 1, "prompt_tokens": 259, "completion_tokens": 49, "ms": 1196, "ts": 1796735173.173}
+{"event": "gate", "stage": "rules", "course": "BIO-305", "attempt": 1, "passed": true, "reason": "", "ts": 1796735173.174}
+{"event": "model_call", "stage": "rules", "course": "BIO-306", "attempt": 1, "prompt_tokens": 239, "completion_tokens": 33, "ms": 807, "ts": 1796735173.982}
+{"event": "gate", "stage": "rules", "course": "BIO-306", "attempt": 1, "passed": true, "reason": "", "ts": 1796735173.982}
+{"event": "model_call", "stage": "rules", "course": "BIO-310", "attempt": 1, "prompt_tokens": 289, "completion_tokens": 49, "ms": 1201, "ts": 1796735175.184}
+{"event": "gate", "stage": "rules", "course": "BIO-310", "attempt": 1, "passed": true, "reason": "", "ts": 1796735175.184}
+{"event": "model_call", "stage": "rules", "course": "BIO-320", "attempt": 1, "prompt_tokens": 436, "completion_tokens": 32, "ms": 890, "ts": 1796735176.075}
+{"event": "gate", "stage": "rules", "course": "BIO-320", "attempt": 1, "passed": true, "reason": "", "ts": 1796735176.075}
+{"event": "model_call", "stage": "rules", "course": "BIO-324", "attempt": 1, "prompt_tokens": 282, "completion_tokens": 48, "ms": 1179, "ts": 1796735177.255}
+{"event": "gate", "stage": "rules", "course": "BIO-324", "attempt": 1, "passed": true, "reason": "", "ts": 1796735177.256}
+{"event": "model_call", "stage": "rules", "course": "BIO-325", "attempt": 1, "prompt_tokens": 301, "completion_tokens": 32, "ms": 821, "ts": 1796735178.077}
+{"event": "gate", "stage": "rules", "course": "BIO-325", "attempt": 1, "passed": true, "reason": "", "ts": 1796735178.078}
+{"event": "model_call", "stage": "rules", "course": "BIO-328", "attempt": 1, "prompt_tokens": 282, "completion_tokens": 33, "ms": 834, "ts": 1796735178.913}
+{"event": "gate", "stage": "rules", "course": "BIO-328", "attempt": 1, "passed": true, "reason": "", "ts": 1796735178.913}
+{"event": "model_call", "stage": "rules", "course": "BIO-330", "attempt": 1, "prompt_tokens": 287, "completion_tokens": 32, "ms": 820, "ts": 1796735179.734}
+{"event": "gate", "stage": "rules", "course": "BIO-330", "attempt": 1, "passed": true, "reason": "", "ts": 1796735179.734}
+{"event": "model_call", "stage": "rules", "course": "BIO-333", "attempt": 1, "prompt_tokens": 318, "completion_tokens": 32, "ms": 824, "ts": 1796735180.559}
+{"event": "gate", "stage": "rules", "course": "BIO-333", "attempt": 1, "passed": true, "reason": "", "ts": 1796735180.56}
+{"event": "model_call", "stage": "rules", "course": "BIO-334", "attempt": 1, "prompt_tokens": 247, "completion_tokens": 33, "ms": 819, "ts": 1796735181.38}
+{"event": "gate", "stage": "rules", "course": "BIO-334", "attempt": 1, "passed": true, "reason": "", "ts": 1796735181.38}
+{"event": "model_call", "stage": "rules", "course": "BIO-336", "attempt": 1, "prompt_tokens": 250, "completion_tokens": 49, "ms": 1170, "ts": 1796735182.552}
+{"event": "gate", "stage": "rules", "course": "BIO-336", "attempt": 1, "passed": true, "reason": "", "ts": 1796735182.552}
+{"event": "model_call", "stage": "rules", "course": "BIO-345", "attempt": 1, "prompt_tokens": 253, "completion_tokens": 32, "ms": 787, "ts": 1796735183.34}
+{"event": "gate", "stage": "rules", "course": "BIO-345", "attempt": 1, "passed": true, "reason": "", "ts": 1796735183.34}
+{"event": "model_call", "stage": "rules", "course": "BIO-346", "attempt": 1, "prompt_tokens": 268, "completion_tokens": 32, "ms": 805, "ts": 1796735184.146}
+{"event": "gate", "stage": "rules", "course": "BIO-346", "attempt": 1, "passed": true, "reason": "", "ts": 1796735184.146}
+{"event": "model_call", "stage": "rules", "course": "BIO-352", "attempt": 1, "prompt_tokens": 370, "completion_tokens": 32, "ms": 848, "ts": 1796735184.995}
+{"event": "gate", "stage": "rules", "course": "BIO-352", "attempt": 1, "passed": true, "reason": "", "ts": 1796735184.995}
+{"event": "model_call", "stage": "rules", "course": "BIO-359", "attempt": 1, "prompt_tokens": 317, "completion_tokens": 48, "ms": 1188, "ts": 1796735186.184}
+{"event": "gate", "stage": "rules", "course": "BIO-359", "attempt": 1, "passed": true, "reason": "", "ts": 1796735186.184}
+{"event": "model_call", "stage": "rules", "course": "BIO-360", "attempt": 1, "prompt_tokens": 270, "completion_tokens": 32, "ms": 811, "ts": 1796735186.996}
+{"event": "gate", "stage": "rules", "course": "BIO-360", "attempt": 1, "passed": true, "reason": "", "ts": 1796735186.997}
+{"event": "model_call", "stage": "rules", "course": "BIO-364", "attempt": 1, "prompt_tokens": 539, "completion_tokens": 64, "ms": 1681, "ts": 1796735188.679}
+{"event": "gate", "stage": "rules", "course": "BIO-364", "attempt": 1, "passed": true, "reason": "", "ts": 1796735188.679}
+{"event": "model_call", "stage": "rules", "course": "BIO-365", "attempt": 1, "prompt_tokens": 304, "completion_tokens": 25, "ms": 678, "ts": 1796735189.359}
+{"event": "gate", "stage": "rules", "course": "BIO-365", "attempt": 1, "passed": true, "reason": "", "ts": 1796735189.359}
+{"event": "model_call", "stage": "rules", "course": "BIO-375", "attempt": 1, "prompt_tokens": 305, "completion_tokens": 32, "ms": 821, "ts": 1796735190.181}
+{"event": "gate", "stage": "rules", "course": "BIO-375", "attempt": 1, "passed": true, "reason": "", "ts": 1796735190.181}
+{"event": "model_call", "stage": "rules", "course": "BIO-415W", "attempt": 1, "prompt_tokens": 324, "completion_tokens": 48, "ms": 1196, "ts": 1796735191.377}
+{"event": "gate", "stage": "rules", "course": "BIO-415W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735191.378}
+{"event": "model_call", "stage": "rules", "course": "BIO-419W", "attempt": 1, "prompt_tokens": 319, "completion_tokens": 32, "ms": 836, "ts": 1796735192.214}
+{"event": "gate", "stage": "rules", "course": "BIO-419W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735192.215}
+{"event": "model_call", "stage": "rules", "course": "BIO-425W", "attempt": 1, "prompt_tokens": 343, "completion_tokens": 32, "ms": 836, "ts": 1796735193.052}
+{"event": "gate", "stage": "rules", "course": "BIO-425W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735193.052}
+{"event": "model_call", "stage": "rules", "course": "BIO-426W", "attempt": 1, "prompt_tokens": 263, "completion_tokens": 32, "ms": 809, "ts": 1796735193.862}
+{"event": "gate", "stage": "rules", "course": "BIO-426W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735193.862}
+{"event": "model_call", "stage": "rules", "course": "BIO-428W", "attempt": 1, "prompt_tokens": 341, "completion_tokens": 27, "ms": 723, "ts": 1796735194.586}
+{"event": "gate", "stage": "rules", "course": "BIO-428W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735194.587}
+{"event": "model_call", "stage": "rules", "course": "BIO-429W", "attempt": 1, "prompt_tokens": 283, "completion_tokens": 38, "ms": 947, "ts": 1796735195.535}
+{"event": "gate", "stage": "rules", "course": "BIO-429W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735195.535}
+{"event": "model_call", "stage": "rules", "course": "BIO-431W", "attempt": 1, "prompt_tokens": 293, "completion_tokens": 32, "ms": 823, "ts": 1796735196.359}
+{"event": "gate", "stage": "rules", "course": "BIO-431W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735196.359}
+{"event": "model_call", "stage": "rules", "course": "BIO-433W", "attempt": 1, "prompt_tokens": 270, "completion_tokens": 32, "ms": 807, "ts": 1796735197.167}
+{"event": "gate", "stage": "rules", "course": "BIO-433W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735197.167}
+{"event": "model_call", "stage": "rules", "course": "BIO-435W", "attempt": 1, "prompt_tokens": 359, "completion_tokens": 32, "ms": 844, "ts": 1796735198.012}
+{"event": "gate", "stage": "rules", "course": "BIO-435W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735198.012}
+{"event": "model_call", "stage": "rules", "course": "BIO-442W", "attempt": 1, "prompt_tokens": 256, "completion_tokens": 49, "ms": 1198, "ts": 1796735199.211}
+{"event": "gate", "stage": "rules", "course": "BIO-442W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735199.212}
+{"event": "model_call", "stage": "rules", "course": "BIO-444W", "attempt": 1, "prompt_tokens": 311, "completion_tokens": 32, "ms": 820, "ts": 1796735200.034}
+{"event": "gate", "stage": "rules", "course": "BIO-444W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735200.034}
+{"event": "model_call", "stage": "rules", "course": "BIO-449W", "attempt": 1, "prompt_tokens": 251, "completion_tokens": 33, "ms": 810, "ts": 1796735200.845}
+{"event": "gate", "stage": "rules", "course": "BIO-449W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735200.845}
+{"event": "model_call", "stage": "rules", "course": "BIO-455W", "attempt": 1, "prompt_tokens": 288, "completion_tokens": 32, "ms": 818, "ts": 1796735201.663}
+{"event": "gate", "stage": "rules", "course": "BIO-455W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735201.663}
+{"event": "model_call", "stage": "rules", "course": "BIO-459W", "attempt": 1, "prompt_tokens": 255, "completion_tokens": 33, "ms": 830, "ts": 1796735202.494}
+{"event": "gate", "stage": "rules", "course": "BIO-459W", "attempt": 1, "passed": true, "reason": "", "ts": 1796735202.495}
+{"event": "model_call", "stage": "reporter", "finding": "F01", "attempt": 1, "prompt_tokens": 178, "completion_tokens": 41, "ms": 1015, "ts": 1796735203.511}
+{"event": "gate", "stage": "reporter", "finding": "F01", "attempt": 1, "passed": true, "reason": "", "ts": 1796735203.512}
+{"event": "model_call", "stage": "reporter", "finding": "F07", "attempt": 1, "prompt_tokens": 178, "completion_tokens": 39, "ms": 914, "ts": 1796735204.426}
+{"event": "gate", "stage": "reporter", "finding": "F07", "attempt": 1, "passed": true, "reason": "", "ts": 1796735204.426}
+{"event": "model_call", "stage": "reporter", "finding": "F10", "attempt": 1, "prompt_tokens": 182, "completion_tokens": 45, "ms": 1039, "ts": 1796735205.465}
+{"event": "gate", "stage": "reporter", "finding": "F10", "attempt": 1, "passed": true, "reason": "", "ts": 1796735205.465}
+{"event": "model_call", "stage": "reporter", "finding": "F04", "attempt": 1, "prompt_tokens": 186, "completion_tokens": 45, "ms": 1057, "ts": 1796735206.523}
+{"event": "gate", "stage": "reporter", "finding": "F04", "attempt": 1, "passed": false, "reason": "R4 failed: the finding marks ['Fall?'] as uncertain; say so in the note.", "ts": 1796735206.523}
+{"event": "model_call", "stage": "reporter", "finding": "F04", "attempt": 2, "prompt_tokens": 266, "completion_tokens": 49, "ms": 1148, "ts": 1796735207.671}
+{"event": "gate", "stage": "reporter", "finding": "F04", "attempt": 2, "passed": true, "reason": "", "ts": 1796735207.671}
+{"event": "model_call", "stage": "reporter", "finding": "F06", "attempt": 1, "prompt_tokens": 176, "completion_tokens": 41, "ms": 972, "ts": 1796735208.644}
+{"event": "gate", "stage": "reporter", "finding": "F06", "attempt": 1, "passed": true, "reason": "", "ts": 1796735208.644}
+{"event": "model_call", "stage": "reporter", "finding": "F13", "attempt": 1, "prompt_tokens": 160, "completion_tokens": 39, "ms": 916, "ts": 1796735209.56}
+{"event": "gate", "stage": "reporter", "finding": "F13", "attempt": 1, "passed": true, "reason": "", "ts": 1796735209.561}
+{"event": "model_call", "stage": "reporter", "finding": "F14", "attempt": 1, "prompt_tokens": 160, "completion_tokens": 39, "ms": 896, "ts": 1796735210.457}
+{"event": "gate", "stage": "reporter", "finding": "F14", "attempt": 1, "passed": true, "reason": "", "ts": 1796735210.457}
+{"event": "model_call", "stage": "reporter", "finding": "F15", "attempt": 1, "prompt_tokens": 175, "completion_tokens": 51, "ms": 1190, "ts": 1796735211.648}
+{"event": "gate", "stage": "reporter", "finding": "F15", "attempt": 1, "passed": true, "reason": "", "ts": 1796735211.648}
+{"event": "model_call", "stage": "reporter", "finding": "P03", "attempt": 1, "prompt_tokens": 230, "completion_tokens": 56, "ms": 1340, "ts": 1796735212.99}
+{"event": "gate", "stage": "reporter", "finding": "P03", "attempt": 1, "passed": true, "reason": "", "ts": 1796735213.018}
+{"event": "model_call", "stage": "reporter", "finding": "P04", "attempt": 1, "prompt_tokens": 231, "completion_tokens": 45, "ms": 1075, "ts": 1796735214.094}
+{"event": "gate", "stage": "reporter", "finding": "P04", "attempt": 1, "passed": true, "reason": "", "ts": 1796735214.094}
+{"event": "model_call", "stage": "reporter", "finding": "P05", "attempt": 1, "prompt_tokens": 229, "completion_tokens": 56, "ms": 1322, "ts": 1796735215.417}
+{"event": "gate", "stage": "reporter", "finding": "P05", "attempt": 1, "passed": true, "reason": "", "ts": 1796735215.417}
+{"event": "model_call", "stage": "reporter", "finding": "P06", "attempt": 1, "prompt_tokens": 229, "completion_tokens": 56, "ms": 1324, "ts": 1796735216.741}
+{"event": "gate", "stage": "reporter", "finding": "P06", "attempt": 1, "passed": true, "reason": "", "ts": 1796735216.741}
+{"event": "model_call", "stage": "reporter", "finding": "P08", "attempt": 1, "prompt_tokens": 231, "completion_tokens": 46, "ms": 1099, "ts": 1796735217.841}
+{"event": "gate", "stage": "reporter", "finding": "P08", "attempt": 1, "passed": true, "reason": "", "ts": 1796735217.841}
+{"event": "model_call", "stage": "reporter", "finding": "P09", "attempt": 1, "prompt_tokens": 231, "completion_tokens": 46, "ms": 1100, "ts": 1796735218.941}
+{"event": "gate", "stage": "reporter", "finding": "P09", "attempt": 1, "passed": true, "reason": "", "ts": 1796735218.941}
+{"event": "model_call", "stage": "reporter", "finding": "F02", "attempt": 1, "prompt_tokens": 217, "completion_tokens": 54, "ms": 1277, "ts": 1796735220.219}
+{"event": "gate", "stage": "reporter", "finding": "F02", "attempt": 1, "passed": true, "reason": "", "ts": 1796735220.219}
+{"event": "model_call", "stage": "reporter", "finding": "F03", "attempt": 1, "prompt_tokens": 217, "completion_tokens": 53, "ms": 1250, "ts": 1796735221.469}
+{"event": "gate", "stage": "reporter", "finding": "F03", "attempt": 1, "passed": true, "reason": "", "ts": 1796735221.469}
+{"event": "model_call", "stage": "reporter", "finding": "F05", "attempt": 1, "prompt_tokens": 171, "completion_tokens": 37, "ms": 879, "ts": 1796735222.349}
+{"event": "gate", "stage": "reporter", "finding": "F05", "attempt": 1, "passed": true, "reason": "", "ts": 1796735222.349}
+{"event": "model_call", "stage": "reporter", "finding": "F08", "attempt": 1, "prompt_tokens": 170, "completion_tokens": 40, "ms": 938, "ts": 1796735223.287}
+{"event": "gate", "stage": "reporter", "finding": "F08", "attempt": 1, "passed": true, "reason": "", "ts": 1796735223.287}
+{"event": "model_call", "stage": "reporter", "finding": "F09", "attempt": 1, "prompt_tokens": 220, "completion_tokens": 49, "ms": 1161, "ts": 1796735224.448}
+{"event": "gate", "stage": "reporter", "finding": "F09", "attempt": 1, "passed": true, "reason": "", "ts": 1796735224.448}
+{"event": "model_call", "stage": "reporter", "finding": "F11", "attempt": 1, "prompt_tokens": 189, "completion_tokens": 48, "ms": 1126, "ts": 1796735225.575}
+{"event": "gate", "stage": "reporter", "finding": "F11", "attempt": 1, "passed": true, "reason": "", "ts": 1796735225.575}
+{"event": "model_call", "stage": "reporter", "finding": "F12", "attempt": 1, "prompt_tokens": 180, "completion_tokens": 46, "ms": 1078, "ts": 1796735226.654}
+{"event": "gate", "stage": "reporter", "finding": "F12", "attempt": 1, "passed": true, "reason": "", "ts": 1796735226.654}
+{"event": "model_call", "stage": "reporter", "finding": "P01", "attempt": 1, "prompt_tokens": 217, "completion_tokens": 39, "ms": 935, "ts": 1796735227.589}
+{"event": "gate", "stage": "reporter", "finding": "P01", "attempt": 1, "passed": true, "reason": "", "ts": 1796735227.589}
+{"event": "model_call", "stage": "reporter", "finding": "P02", "attempt": 1, "prompt_tokens": 192, "completion_tokens": 31, "ms": 746, "ts": 1796735228.336}
+{"event": "gate", "stage": "reporter", "finding": "P02", "attempt": 1, "passed": true, "reason": "", "ts": 1796735228.336}
+{"event": "model_call", "stage": "reporter", "finding": "P07", "attempt": 1, "prompt_tokens": 193, "completion_tokens": 55, "ms": 1285, "ts": 1796735229.621}
+{"event": "gate", "stage": "reporter", "finding": "P07", "attempt": 1, "passed": true, "reason": "", "ts": 1796735229.622}
+{"event": "run_end", "findings": 24, "invalid": [], "fallbacks": 0, "ts": 1796735229.622}
