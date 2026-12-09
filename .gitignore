@@ -11,3 +11,4 @@ __pycache__/
 .venv/
 .env
 plan_out/
+out_hidden/

@@ -1,6 +1,6 @@
 {
   "model": "qwen3:14b",
-  "model_digest": "",
+  "model_digest": "bdbd181c33f2",
   "host": "http://localhost:11434",
   "timeout_s": 300,
   "num_ctx": null,
