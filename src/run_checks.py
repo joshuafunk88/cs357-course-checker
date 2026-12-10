@@ -3,6 +3,7 @@ Each finding: id, check, severity, sheet/cell or row, message, evidence (workboo
 """
 import json, re, sys, difflib
 from parse_workbook import parse_workbook
+from sanitize import PLACEHOLDER
 
 def tidy(s): return " ".join(str(s).split())
 
@@ -86,6 +87,19 @@ def run_checks(d):
             if c["every_year"] == "yes" or (c["every_year"] == "alternate" and c["parity"] == parity): missing.append(f'{"/".join(c["depts"])}-{c["number"]}')
         if missing:
             add("expected_not_planned", "low", f"{label} plan", f'The catalog sheet indicates these courses run in {label}, but they are not in the plan: ' + ", ".join(missing) + ".", courses=missing)
+    # checks on the chair's catalog sheet itself (added Dec 9 after the independent hidden-error test). Messages carry the row and course
+    # number only, never the raw cell text, so a personnel remark typed into one of these cells cannot reach the report.
+    for c in d["catalog"]:
+        if not c.get("usable"): continue
+        where = f'catalog sheet, row {c["row"]} ({c["raw_number"]})'
+        cap = c.get("cap")
+        if isinstance(cap, (int, float)) and not isinstance(cap, bool) and cap <= 0:
+            add("catalog_cap_zero", "medium", where, f'The catalog sheet gives a typical capacity of {cap:g} for {c["raw_number"]}. Please check whether that is a typo.')
+        if c.get("every_year_raw") == PLACEHOLDER:
+            add("catalog_frequency_unrecognized", "medium", where, f'The "Every Year" entry for {c["raw_number"]} is not one of the usual values (Yes, No, No (odd), No (even), or a question-marked version). Please check for a typo.')
+        n3 = int(c["number"][:3]) if c["number"][:3].isdigit() else None
+        if n3 is not None and not 100 <= n3 <= 499:
+            add("catalog_number_out_of_range", "medium", where, f'Course number {c["raw_number"]} is outside the 100-499 range used by the other catalog rows. Please check whether the number is a typo.')
     # parsed == checked invariant
     n_parsed = sum(len(p["rows"]) for p in d["plans"])
     return F, {"plan_rows_parsed": n_parsed, "catalog_rows": len(d["catalog"]), "catalog_rows_unusable": [c["raw_number"] for c in d["catalog"] if not c["usable"]]}

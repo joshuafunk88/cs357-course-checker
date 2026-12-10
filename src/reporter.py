@@ -55,13 +55,14 @@ def word_finding(f, llm, tracer, max_rounds=3):
     tracer.log(event="fallback", stage="reporter", finding=f["id"])
     return f["message"], "fallback"            # deterministic wording; the finding is never lost
 
+CODE_WORDED = {"expected_not_planned", "catalog_cap_zero", "catalog_frequency_unrecognized", "catalog_number_out_of_range"}   # exact wording from the check
 NOT_CHECKED = ["Room and time scheduling", "Who teaches each course", "Prerequisite logic (and/or, permission of instructor); only the list of courses is compared",
                "Rules of the major or minor", "Student enrollment data beyond the seat totals in the workbook"]
 
 def build_report(findings, llm, tracer, notes=(), withheld=()):
     items = []
     for f in sorted(findings, key=lambda x: (SEV[x["severity"]], x["id"])):
-        if f["check"] == "expected_not_planned": text, how = f["message"], "code"     # exact wording from the check; a model rewrite dropped "the sheet says it runs this term"
+        if f["check"] in CODE_WORDED: text, how = f["message"], "code"     # exact wording from the check; a model rewrite dropped "the sheet says it runs this term"
         else: text, how = word_finding(f, llm, tracer)
         if f["check"] == "term_mismatch" and "intended" not in text.lower(): text = text.rstrip() + " Please confirm this is intended."   # chair: such mismatches are often deliberate
         items.append({"id": f["id"], "severity": f["severity"], "text": text, "source": cite(f), "worded_by": how})
