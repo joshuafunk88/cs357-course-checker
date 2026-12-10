@@ -74,6 +74,8 @@ The evaluation harness (`src/evaluate.py`, `rescore.py`, `bias_probe.py`, `token
 | Tokens per workbook | 21,852 | 14,212 |
 | Quotes spliced from two sources or found nowhere | 0 (by construction) | 218 of 752 (29%) |
 
+**Schedule planner (v0.9):** on two terms, the code planner had 0 constraint violations and the one-prompt baseline 4 to 6 per run (missed courses, wrong-term courses). The planner's 0 is true by construction because the scorer uses the planner's own rule; the independent reference is the chair's plans (planner matches 6 of 10 and 9 of 13 of her courses). See `artifacts/planner_results.md`. Bias/privacy probe for the planner: `PYTHONPATH=src python3 src/planner_probe.py WORKBOOK.xlsx "Fall 2027,Spring 2028"`. Chair review sheet: `artifacts/chair_feedback_sheet.md`.
+
 Limits: the seeded errors and the checks were written by the same team, so the independent test (Micah's unseen errors) is pending; the baseline scorer was written after its first run; one model and one workbook so far.
 
 ## Repository map

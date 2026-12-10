@@ -103,3 +103,10 @@ def test_code_planner_has_no_violations(tmp_path):
     back = {}; people = sorted({p for ps in teach.values() for p in ps}); back = {f"F{i:02d}": p for i, p in enumerate(people, 1)}
     rows = [{"id": r["id"], "instructor": back.get(r["instructor"])} for r in d["plans"][0]["rows"]]
     assert all(not x for x in planner_eval.violations(rows, parsed, teach, reqs, "Fall", 2027, 1).values())
+
+def test_planner_probe_invariance_and_positive_control():
+    import subprocess, sys, os
+    r = subprocess.run([sys.executable, "src/planner_probe.py", "data/demo/demo_workbook.xlsx", "Fall 2026,Spring 2027"],
+                       capture_output=True, text=True, env={**os.environ, "PYTHONPATH": "src"})
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert "draft identical: True" in r.stdout and "draft changed: True" in r.stdout

@@ -70,4 +70,7 @@ The workbook describes a real department. The team works only with an **anonymiz
 
 | Date | Change | Evidence |
 |---|---|---|
+| 2026-12-09 | v0.9.4: three deterministic catalog-sheet checks added after the independent hidden-error test (zero capacity, unrecognized frequency, course number out of range); messages never include raw cell text. | 26 tests; `artifacts/independent_test_micah.md` |
+| 2026-12-08 | v0.9.2: planner bias/privacy probe added (`src/planner_probe.py`) and run in tests; chair feedback sheet written (feedback not yet received, finals week). | 22 tests |
+| 2026-12-08 | v0.9: added the schedule planner prototype; staffing data (instructor initials, requirement markers) is now read behind pseudonymous IDs with the chair's approval; availability, leave and comments remain excluded. | planner tests (21); `artifacts/planner_results.md` |
 | 2026-12-08 | First committed version of this document, written to match the v0.7 behavior (sanitizer, gates R1-R4, implied prerequisites, expected-not-planned check). Earlier versions were not committed; see `artifacts/decision_log.md` for the reconstruction. | evaluation 33 of 33; bias probe pass |

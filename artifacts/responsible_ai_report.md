@@ -76,6 +76,10 @@ Baseline per seed (found / expected over 3 runs): S01 1/3, S02 0/3, S03 2/3, S04
 
 **Gaps to close before submission:** run the probe against the baseline as well (the assignment asks for both systems); report the result in the presentation; the sanitizer cannot catch a remark worded like a course title.
 
+## Planner addendum (v0.9)
+
+The planner is plain code and uses no model tokens, so its energy cost is negligible. The one-prompt baseline for the same task used 12,793 tokens and about 54 s over six runs (about 2.3 Wh and 0.6 g CO2e at the assumed 150 W). Correctness: 0 violations for the code planner against 4 to 6 per baseline run, with the circularity caveat in `planner_results.md`. Bias: the planner receives pseudonymous IDs, and no leave, comment or availability text. The probe is extended to the planner (`src/planner_probe.py`, run in the test suite on the synthetic demo workbook): leave notes, cell comments and an extra faculty sheet leave the draft byte-identical (invariance), and rotating the instructor initials changes it (positive control, so the probe is not blind). Remarks typed into title/term/prerequisite cells did not reach the draft. Limit: on the synthetic workbook two of the five leak variants target courses the demo does not have, so this check needs to be rerun on the real workbook by the team; it has not been.
+
 ## One plain-language sentence per area (for the stakeholder segment)
 
 - **Cost:** a check takes about a minute and uses about 3 watt-hours, what a 10-watt LED bulb uses in under 20 minutes (at an assumed 150 W draw).
