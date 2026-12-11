@@ -7,7 +7,7 @@ A local, read-only tool that checks a Biology department chair's draft term plan
 ## Quickstart (offline demo, about a minute, no model needed)
 
 ```bash
-git clone <repo-url> && cd <repo>
+git clone https://github.com/joshuafunk88/cs357-course-checker && cd cs357-course-checker
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python src/cli.py --workbook data/demo/demo_workbook.xlsx --chunks data/demo/demo_chunks.jsonl --out out --mock
@@ -23,7 +23,7 @@ Requirements: Python 3.13, and `pdftotext` (poppler) only if you build catalog c
 | Key | Default | Meaning |
 |---|---|---|
 | `model` | `qwen3:14b` | Ollama model name |
-| `model_digest` | empty | Pin: first characters of the digest from `ollama list`; the CLI refuses a mismatch. **Fill this in before submission** |
+| `model_digest` | `bdbd181c33f2` | Pin: first characters of the digest from `ollama list`; the CLI refuses a mismatch. |
 | `host` | `http://localhost:11434` | Ollama address (local) |
 | `timeout_s`, `num_ctx` | 300, null | Request timeout, context window |
 | `rules_temperature`, `rules_seed` | 0.0, 42 | Rules agent decoding settings |
@@ -61,7 +61,7 @@ Builds a first-draft schedule from the chair's own sheet: what the sheet says ru
 ## Tests and evaluation
 
 ```bash
-pip install -r requirements-dev.txt && python -m pytest -q      # 13 offline tests, including an end-to-end run and the personnel canary
+pip install -r requirements-dev.txt && python -m pytest -q      # 28 offline tests, including an end-to-end run and the personnel canary
 ```
 
 The evaluation harness (`src/evaluate.py`, `rescore.py`, `bias_probe.py`, `tokens_ledger.py`, `estimate.py`) needs the department's workbook layout and the seeded copies. The workbook is private and is **not** in this repository; results and traces are in `artifacts/`.
