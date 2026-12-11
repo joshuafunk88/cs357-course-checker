@@ -12,7 +12,7 @@ def safe_title(s):
     raw = " ".join(str(s or "").split())
     t = re.sub(r"[\(\[][^\)\]]*[\)\]]?", "", raw)           # (...) and [...]
     t = re.split(r"\s[-–—]\s|;", t)[0].strip(" ,")
-    if PERSONNEL.search(t) or len(t.split()) > 10 or re.search(r"[@=]", t): return PLACEHOLDER, True
+    if len(t.split()) > 10 or re.search(r"[@=]", t): return PLACEHOLDER, True
     return t, t != raw
 
 FREQ = re.compile(r"^(?:\?+|none|(?:yes|no)?\s*\??\s*(?:\(\s*(?:odd|even)\s*\))?\s*\??(?:\s*if no\s*\(\s*(?:odd|even)\s*\))?)$", re.I)
