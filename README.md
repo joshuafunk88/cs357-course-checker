@@ -16,7 +16,7 @@ cat out/report.md
 
 The demo uses invented courses and a mock model. For the real model, install [Ollama](https://ollama.com), run `ollama pull qwen3:14b`, and drop `--mock`. Docker: `docker run --rm ghcr.io/<owner>/<repo>:v1.0.0` runs the same demo.
 
-Requirements: Python 3.13, and `pdftotext` (poppler) only if you build catalog chunks from a PDF: `python src/catalog_ingest.py catalog.pdf --year 2026-27 --out chunks.jsonl`.
+Requirements: `git`, and Python 3.13 with the `venv` and `pip` modules (check with `python3 --version`; older versions are untested; on Ubuntu: `sudo apt install git python3-venv python3-pip`). Also `pdftotext` (poppler) only if you build catalog chunks from a PDF: `python src/catalog_ingest.py catalog.pdf --year 2026-27 --out chunks.jsonl`.
 
 ## Configuration (`config.json`)
 
