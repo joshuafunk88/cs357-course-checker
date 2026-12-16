@@ -2,7 +2,7 @@ name: Publish
 # Runs only when a person pushes a release tag (git tag v1.0.0 && git push origin v1.0.0). It re-runs the tests first and publishes only if they pass.
 on:
   push:
-    tags: ["v*"]
+    tags: ["v*", "submission"]
 permissions: { contents: read, packages: write }
 jobs:
   test:
